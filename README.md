@@ -106,6 +106,8 @@ flowchart LR
 
 ## Cómo empezar
 
+Guía de instalación: [docs/INSTALACION.md](docs/INSTALACION.md).
+
 1. Clona el repositorio y, en la raíz, copia `.env.example` a `.env`. Completa `GEMINI_API_KEY` con tu clave de [Google AI Studio](https://aistudio.google.com/).
 2. Instala las dependencias de desarrollo y ejecuta las pruebas:
 
