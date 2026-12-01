@@ -1,5 +1,13 @@
 # alexa-gemini-skill
 
+![CI](https://github.com/Stiven-Chacon/alexa-gemini-skill/actions/workflows/ci.yml/badge.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Node.js](https://img.shields.io/badge/Node.js-16-339933?logo=node.js&logoColor=white)
+![Alexa Skill](https://img.shields.io/badge/Alexa-Skill-00CAFF?logo=amazonalexa&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google-Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/AWS-DynamoDB-4053D6?logo=amazondynamodb&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-290%20passing-brightgreen)
+
 Skill personal de Alexa en español que responde preguntas usando la IA de **Google Gemini**, para que Alexa sea más inteligente de forma gratuita.
 
 Es un proyecto **open source**: quien quiera usarla despliega su propia copia con su propia API key de Gemini.
@@ -25,7 +33,7 @@ Es un proyecto **open source**: quien quiera usarla despliega su propia copia co
 ### Ejemplos
 
 - "Alexa, abre asistente nova"
-- "cuál es el río más largo del mundo" / "quien fue el primer ganador de la copa del mundo"
+- "cuál es el río más largo del mundo" / "quién ganó el mundial de fútbol de 1930"
 - "cuéntame más" / "dame un ejemplo"
 - "olvídame" / "borra mis datos"
 
